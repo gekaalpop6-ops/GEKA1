@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌙 مفاجأة رمضان</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stars"></div>
+<div id="lanternsContainer"></div>
+
+<div class="container">
+  <div class="card" id="formSection">
+
+    <h2>🌙 اعمل مفاجأة رمضان لصحابك</h2>
+
+    <input type="file" id="imageInput" accept="image/*">
+    <input type="text" id="nameInput" placeholder="اكتب اسم صاحبك">
+
+    <button onclick="generateLink()">🔥 إنشاء المفاجأة</button>
+
+    <p id="generatedLink"></p>
+
+  </div>
+</div>
+
+<!-- مكتبات -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+<script src="script.js" defer></script>
+<audio id="takbeerAudio" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+
+</body>
+</html>
